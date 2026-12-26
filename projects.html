@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects — Nathnael Nigussie | Full-Stack & Mobile Developer</title>
+    <meta name="description" content="Explore web apps, mobile applications, and software systems built by Nathnael Nigussie — individually and with Bulbula Software Solutions.">
+    <meta name="theme-color" content="#0c0a09">
+
+    <!-- Open Graph / Social Preview -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://webcode.codes/projects.html">
+    <meta property="og:title" content="Projects — Nathnael Nigussie">
+    <meta property="og:description" content="Explore web apps, mobile applications, and software systems built by Nathnael Nigussie and Bulbula Software Solutions.">
+    <meta property="og:image" content="https://webcode.codes/assets/hero.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Projects — Nathnael Nigussie">
+    <meta name="twitter:description" content="Explore web apps, mobile applications, and software systems built by Nathnael Nigussie and Bulbula Software Solutions.">
+    <meta name="twitter:image" content="https://webcode.codes/assets/hero.png">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="apple-touch-icon" href="assets/pp.jpg">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Icons & Styles -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style/style.css?v=2.1">
+</head>
+
+<body>
+    <!-- Top notification toast -->
+    <div id="toast" class="toast" role="alert" aria-live="polite"></div>
+
+    <!-- Navigation Header -->
+    <header>
+        <nav class="nav-container" aria-label="Main Navigation">
+            <a href="index.html#top" class="brand-link" aria-label="Nathnael Nigussie">
+                <span class="brand-avatar">
+                    <img src="assets/pp.jpg" alt="Nathnael" width="34" height="34">
+                </span>
+                <span class="brand-name">
+                    Nathnael<span class="text-gold">.</span>
+                </span>
+            </a>
+
+            <div class="desktop-menu">
+                <a href="index.html#services" class="nav-link">Services</a>
+                <a href="index.html#process" class="nav-link">Process</a>
+                <a href="index.html#stack" class="nav-link">Stack</a>
+                <a href="index.html#estimator" class="nav-link">Estimator</a>
+                <a href="index.html#about" class="nav-link">About</a>
+                <a href="projects.html" class="nav-link active" aria-current="page">Projects</a>
+            </div>
+
+            <div class="nav-right">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle light and dark theme" title="Toggle theme">
+                    <i class="fas fa-sun"></i>
+                </button>
+                <a href="index.html#contact" class="btn btn-primary nav-cta">Start a Project</a>
+                <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+
+        <!-- Mobile Dropdown -->
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="index.html#services" class="mobile-link">Services</a>
+            <a href="index.html#process" class="mobile-link">Process</a>
+            <a href="index.html#stack" class="mobile-link">Stack</a>
+            <a href="index.html#estimator" class="mobile-link">Estimator</a>
+            <a href="index.html#about" class="mobile-link">About</a>
+            <a href="projects.html" class="mobile-link active" aria-current="page">Projects</a>
+            <a href="index.html#contact" class="mobile-link mobile-cta">Start a Project</a>
+        </div>
+    </header>
+
+    <main id="top">
+        <!-- Projects Hero -->
+        <section class="projects-hero">
+            <div class="hero-ambient" aria-hidden="true"></div>
+            <div class="container">
+                <div class="projects-hero-content">
+                    <div>
+                        <span class="eyebrow">Project Archive</span>
+                        <h1 class="projects-title">
+                            Software built for <span class="shimmer-gold">real users.</span>
+                        </h1>
+                        <p class="projects-subtitle">
+                            A complete collection of web platforms, mobile apps, and internal tools I've designed and shipped — individually and with the Bulbula studio.
+                        </p>
+                    </div>
+                    <div class="projects-summary-pill">
+                        <span class="summary-dot" aria-hidden="true"></span>
+                        <span id="projectsCount" aria-live="polite">Loading projects...</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Filter Toolbar & Grid -->
+        <section class="section-block projects-catalog-section">
+            <div class="container">
+                <!-- Controls Toolbar -->
+                <div class="projects-toolbar">
+                    <div class="filter-pills" id="categoryFilters" role="group" aria-label="Filter projects by category">
+                        <button type="button" class="filter-pill active" data-category="all" aria-pressed="true">All</button>
+                        <button type="button" class="filter-pill" data-category="web" aria-pressed="false">Web Apps</button>
+                        <button type="button" class="filter-pill" data-category="mobile" aria-pressed="false">Mobile Apps</button>
+                        <button type="button" class="filter-pill" data-category="systems" aria-pressed="false">Systems & Tools</button>
+                        <button type="button" class="filter-pill" data-category="corporate" aria-pressed="false">Corporate</button>
+                    </div>
+
+                    <div class="toolbar-inputs">
+                        <div class="search-box">
+                            <i class="fas fa-search" aria-hidden="true"></i>
+                            <label for="projectSearch" class="sr-only">Search projects</label>
+                            <input type="search" id="projectSearch" placeholder="Search name, stack, or keyword..." autocomplete="off">
+                        </div>
+
+                        <div class="sort-box">
+                            <label for="projectSort" class="sr-only">Sort projects</label>
+                            <select id="projectSort">
+                                <option value="featured">Featured first</option>
+                                <option value="newest">Newest first</option>
+                                <option value="oldest">Oldest first</option>
+                                <option value="alpha">Name (A–Z)</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projects Grid -->
+                <div class="projects-grid" id="projectsGrid"></div>
+
+                <!-- Empty State -->
+                <div class="projects-empty" id="projectsEmpty" hidden>
+                    <div class="empty-icon" aria-hidden="true">
+                        <i class="fas fa-folder-open"></i>
+                    </div>
+                    <h3>No matching projects found</h3>
+                    <p>Try clearing your search term or switching back to all categories.</p>
+                    <button type="button" class="btn btn-secondary" id="resetFiltersBtn">
+                        <i class="fas fa-rotate-left"></i> Reset filters
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bottom CTA Banner -->
+        <section class="section-block projects-cta-section">
+            <div class="container">
+                <div class="projects-cta-card">
+                    <div class="projects-cta-copy">
+                        <span class="eyebrow">Have something in mind?</span>
+                        <h2>Let's build your next product.</h2>
+                        <p>Whether you need a web platform, mobile app, or a full-stack MVP, you'll work directly with the engineer shipping the code.</p>
+                    </div>
+                    <div class="projects-cta-actions">
+                        <a href="index.html#contact" class="btn btn-primary btn-lg">
+                            Start a project <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <a href="index.html#estimator" class="btn btn-secondary btn-lg">
+                            Estimate timeline
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Project Quick-View Dialog -->
+    <dialog id="projectModal" class="project-dialog" aria-labelledby="modalTitle">
+        <div class="dialog-shell">
+            <button type="button" class="dialog-close" id="closeModalBtn" aria-label="Close project details">
+                <i class="fas fa-xmark"></i>
+            </button>
+            <div class="dialog-media">
+                <img id="modalImage" src="" alt="">
+                <span class="work-badge" id="modalBadge"></span>
+            </div>
+            <div class="dialog-body">
+                <div class="dialog-meta">
+                    <span class="work-year" id="modalYear"></span>
+                    <span class="dialog-role" id="modalRole"></span>
+                </div>
+                <h2 id="modalTitle"></h2>
+                <p class="dialog-desc" id="modalDescription"></p>
+
+                <div class="dialog-outcome" id="modalOutcomeWrap" hidden>
+                    <span class="outcome-label"><i class="fas fa-chart-line" aria-hidden="true"></i> Outcome</span>
+                    <p id="modalOutcome"></p>
+                </div>
+
+                <div class="dialog-highlights-wrap" id="modalHighlightsWrap">
+                    <h3>Key Highlights</h3>
+                    <ul class="dialog-highlights" id="modalHighlights"></ul>
+                </div>
+
+                <div class="work-tags" id="modalTags"></div>
+
+                <div class="dialog-actions" id="modalActions"></div>
+            </div>
+        </div>
+    </dialog>
+
+    <!-- Studio Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <span class="footer-logo">Nathnael<span class="text-gold">.</span></span>
+                <p>Senior Full-Stack & Mobile Developer · Partner at <a href="https://bulbula.webcode.codes/" target="_blank" rel="noopener noreferrer" class="link-gold">Bulbula Software Solutions</a></p>
+            </div>
+            <div class="footer-right">
+                <div class="footer-links">
+                    <a href="index.html">Home</a>
+                    <a href="https://www.github.com/nathnael19" target="_blank" rel="noopener noreferrer">GitHub</a>
+                </div>
+                <p>&copy; 2026 Nathnael Nigussie. Built to ship.</p>
+                <a href="#top" class="back-top-btn" aria-label="Scroll back to top" title="Back to top">
+                    <i class="fas fa-arrow-up"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/scripts.js?v=2.1"></script>
+    <script src="js/projects.js?v=1.0"></script>
+</body>
+
+</html>
